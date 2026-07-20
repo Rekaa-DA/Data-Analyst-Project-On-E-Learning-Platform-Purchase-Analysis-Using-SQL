@@ -1,3 +1,8 @@
+============================================
+ONLINE E-LEARNING PLATFORM SALES ANALYSIS
+Database: Online_platform
+============================================
+
 CREATE Database Online_platform;
 Use Online_platform;
 
