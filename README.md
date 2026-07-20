@@ -16,8 +16,6 @@ SQL concepts such as `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `GROUP BY`, `HAVIN
 
 The analysis helped identify top-performing courses, high-value learners, category-wise revenue performance and courses with low or no demand.
 
----
-
 ## 🚀 Tech Stack
 
 <p>
@@ -25,8 +23,6 @@ The analysis helped identify top-performing courses, high-value learners, catego
   <img src="https://img.shields.io/badge/SQL-336791"/>
   <img src="https://img.shields.io/badge/Database%20Design-025E8C"/>
 </p>
-
----
 
 ## ⚡ SQL Concepts Used
 
@@ -47,8 +43,6 @@ The analysis helped identify top-performing courses, high-value learners, catego
 * Data Filtering
 * Multi-table Analysis
 
----
-
 ## 🗄️ Database and Schema
 
 A MySQL database named `Online_platform` was created for this project.
@@ -64,8 +58,6 @@ Stores learner-related information.
 | `learner_id` | Primary Key     |
 | `full_name`  | Learner name    |
 | `country`    | Learner country |
-
----
 
 ### 📚 `courses` Table
 
@@ -85,8 +77,6 @@ Course categories include:
 * Excel
 * Power BI
 
----
-
 ### 🛒 `purchases` Table
 
 Stores learner transaction details.
@@ -101,8 +91,6 @@ Stores learner transaction details.
 
 The `learner_id` and `course_id` fields were connected using foreign key relationships to maintain data consistency and relational integrity.
 
----
-
 ## 📦 Sample Data
 
 The database was populated with:
@@ -114,8 +102,6 @@ The database was populated with:
 * 📊 Courses across multiple categories
 
 The dataset was designed to support learner behavior analysis, course performance analysis and revenue analysis.
-
----
 
 ## 🎯 Project Objectives
 
@@ -129,8 +115,6 @@ The dataset was designed to support learner behavior analysis, course performanc
 8. Practice SQL joins and relational database analysis
 9. Generate business insights from transactional data
 10. Provide recommendations to improve course sales and learner engagement
-
----
 
 ## 📊 Key Business Insights
 
@@ -152,8 +136,6 @@ The dataset was designed to support learner behavior analysis, course performanc
 
 9. 📊 The analysis successfully identified both high-performing and low-performing courses within the e-learning platform.
 
----
-
 ## 🧠 Key Insights
 
 * Power BI was the highest-revenue course category.
@@ -163,8 +145,6 @@ The dataset was designed to support learner behavior analysis, course performanc
 * Learner purchase behavior can support personalized course recommendations.
 * SQL joins enabled effective analysis across multiple relational tables.
 * Revenue analysis provided insights into learner spending and course performance.
-
----
 
 ## 📈 Analytics Approach
 
@@ -184,8 +164,6 @@ Evaluated learner spending behavior and identified high-value learners and popul
 
 Recommended targeted marketing, course bundles, discounts and personalized course recommendations to improve platform growth.
 
----
-
 ## 💡 Business Recommendations
 
 1. Focus marketing efforts on high-performing categories such as **Power BI, SQL and Python**.
@@ -198,8 +176,6 @@ Recommended targeted marketing, course bundles, discounts and personalized cours
 
 5. Regularly analyze learner trends and course performance to improve business growth and learner engagement.
 
----
-
 ## 🛠️ Tools Used
 
 * MySQL
@@ -210,8 +186,6 @@ Recommended targeted marketing, course bundles, discounts and personalized cours
 * Revenue Analysis
 * Business Analysis
 
----
-
 ## 📌 Conclusion
 
 This project demonstrated how MySQL and SQL queries can be used to analyze learner purchase patterns, course popularity and revenue trends within an online e-learning platform.
@@ -219,8 +193,6 @@ This project demonstrated how MySQL and SQL queries can be used to analyze learn
 By designing a relational database and applying SQL joins, aggregations and business analysis techniques, the project successfully identified top-performing courses, high-value learners, high-revenue categories and courses with low demand.
 
 The insights generated from this analysis can support data-driven decisions related to marketing strategy, course management, personalized recommendations and learner engagement.
-
----
 
 ## 👤 Author
 
